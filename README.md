@@ -1,16 +1,23 @@
-## Hi there 👋
+# 👋 Hi, I'm Adrian Villodres Fernández
 
-<!--
-**AdrianVillodres/AdrianVillodres** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎮 **Game Developer** based in **Barcelona, Spain**, 21 years old.
 
-Here are some ideas to get you started:
+## 🧑‍💻 About me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm a developer specialized in **videogame programming**, passionate about building interactive experiences and learning something new with every project.
+
+## 🎓 Education
+
+- Higher Technician in **Multiplatform Application Development** (DAM)
+- Intermediate Technician in **Microcomputer Systems and Networks** (SMR)
+
+## 🌱 Currently learning
+
+![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
+
+## 📫 Get in touch
+
+- 📧 Email: [villodresfernandezadrian@gmail.com](mailto:villodresfernandezadrian@gmail.com)
+- 💼 LinkedIn: [Adrian Villodres](https://www.linkedin.com/in/adrian-villodres-38b82741a/)
