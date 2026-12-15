@@ -8,7 +8,7 @@ I'm a developer specialized in **videogame programming**, passionate about build
 
 ## 🎓 Education
 
-- Higher Technician in **Multiplatform Application Development** (DAM)
+- Higher Technician in **Multiplatform Application Development** (DAM), specialization in **Video Games & Digital Leisure**
 - Intermediate Technician in **Microcomputer Systems and Networks** (SMR)
 
 ## 🌱 Currently learning
